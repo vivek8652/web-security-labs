@@ -31,7 +31,7 @@ clause itself instead of just supplying a category value.
 
 ## Payload Used
 ```
- ' OR 1=1--]
+ ' OR 1=1--
 ```
 ## Impact
 This vulnerability allows an attacker to manipulate backend SQL logic
