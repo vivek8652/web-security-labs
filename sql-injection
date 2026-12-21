@@ -31,7 +31,7 @@ clause itself instead of just supplying a category value.
 
 ## Payload Used
 ```
-[apna exact payload yaha daalo, e.g. ' OR 1=1--]
+ ' OR 1=1--]
 ```
 ## Impact
 This vulnerability allows an attacker to manipulate backend SQL logic
@@ -48,8 +48,3 @@ data outside the application's intended access controls).
 - Follow the principle of least privilege for the database account used
   by the application.
 
-## Key Takeaway
-This lab reinforced how unsanitized input in a WHERE clause can be
-leveraged to alter query logic entirely, not just inject extra data —
-and why parameterized queries are non-negotiable for any
-database-backed application.
